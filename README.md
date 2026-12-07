@@ -17,7 +17,7 @@ cellular automaton known as [Conway's Game of Life](https://en.wikipedia.org/wik
 
 ## Number of Languages
 
-- 40
+- 41
 
 ## Implementation Languages
 
@@ -28,6 +28,7 @@ cellular automaton known as [Conway's Game of Life](https://en.wikipedia.org/wik
 |C++|C++23|[Site](https://isocpp.org/)|[README](/C++/README.md)|
 |C|C23|[Site](https://www.c-language.org/)|[README](/C/README.md)|
 |ChucK|1.5.5.9|[Site](https://chuck.cs.princeton.edu/)||
+|Crystal|1.22.2|[Site](https://crystal-lang.org/)||
 |D|1.42.0|[Site](https://dlang.org/)||
 |Dart|3.13.6|[Site](https://dart.dev/)||
 |Eiffel|2022|[Site](https://www.liberty-eiffel.org/)||
