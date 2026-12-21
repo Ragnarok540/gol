@@ -17,7 +17,7 @@ cellular automaton known as [Conway's Game of Life](https://en.wikipedia.org/wik
 
 ## Number of Languages
 
-- 42
+- 43
 
 ## Implementation Languages
 
@@ -34,6 +34,7 @@ cellular automaton known as [Conway's Game of Life](https://en.wikipedia.org/wik
 |Eiffel|2022|[Site](https://www.liberty-eiffel.org/)||
 |Elixir|1.20.1|[Site](https://elixir-lang.org/)|[README](/Elixir/README.md)|
 |Erlang|29|[Site](https://www.erlang.org/)|[README](/Erlang/README.md)|
+|Factor|0.102|[Site](https://factorcode.org/)||
 |Forth|0.7.3|[Site](https://gforth.org/)||
 |Fortran|2023|[Site](https://fortran-lang.org/)|[README](/Fortran/README.md)|
 |Freebasic|1.10.1|[Site](https://www.freebasic.net/)||

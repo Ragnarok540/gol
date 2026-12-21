@@ -2,9 +2,9 @@ USING: io kernel math math.parser namespaces prettyprint sequences threads ;
 
 IN: conway
 
-CONSTANT: width 5
+CONSTANT: width 10
 
-CONSTANT: height 5
+CONSTANT: height 10
 
 SYMBOL: size
     width height * size set
@@ -15,29 +15,17 @@ SYMBOL: i
 SYMBOL: j
     0 j set
 
-SYMBOL: x
-
-SYMBOL: y
-
 SYMBOL: state
 
 SYMBOL: neighbors
 
 SYMBOL: grid
-    { 0 1 0 0 0
-      0 0 1 0 0
-      1 1 1 0 0
-      0 0 0 0 0
-      0 0 0 0 0 } grid set
+    { } size get [ 0 prefix ] times grid set
 
 SYMBOL: new-grid
 
 : new-grid-set ( -- )
-    { 0 0 0 0 0
-      0 0 0 0 0
-      0 0 0 0 0
-      0 0 0 0 0
-      0 0 0 0 0 } new-grid set ;
+    { } size get [ 0 prefix ] times new-grid set ;
 
 : fm ( n n -- n n )
     swap width rem swap height rem ;
@@ -67,42 +55,39 @@ SYMBOL: new-grid
     ] times
     0 i set ;
 
-: count-neighbors ( n n -- n )
-    y set x set
-    x get 1 + y get     query-grid ! n
-    x get 1 + y get 1 + query-grid ! ne
-    x get     y get 1 + query-grid ! e
-    x get 1 - y get 1 + query-grid ! se
-    x get 1 - y get     query-grid ! s
-    x get 1 - y get 1 - query-grid ! sw
-    x get     y get 1 - query-grid ! w
-    x get 1 + y get 1 - query-grid ! nw
+:: count-neighbors ( x y -- neighbors )
+    x 1 + y     query-grid ! n
+    x 1 + y 1 + query-grid ! ne
+    x     y 1 + query-grid ! e
+    x 1 - y 1 + query-grid ! se
+    x 1 - y     query-grid ! s
+    x 1 - y 1 - query-grid ! sw
+    x     y 1 - query-grid ! w
+    x 1 + y 1 - query-grid ! nw
     + + + + + + + ;
 
-: game-logic ( n n -- n )
-    neighbors set state set
-    state get 1 = [
-        neighbors get 2 < [
+:: game-logic ( state neighbors -- next-state )
+    state 1 = [
+        neighbors 2 < [
             0
         ] [
-            neighbors get 3 > [
+            neighbors 3 > [
                 0
             ] [
-                state get
+                state
             ] if
         ] if
     ] [
-        neighbors get 3 = [
+        neighbors 3 = [
             1
         ] [
-            state get
+            state
         ] if
     ] if ;
 
-: step-cell ( n n -- n )
-    y set x set
-    x get y get query-grid
-    x get y get count-neighbors
+:: step-cell ( x y -- next-state )
+    x y query-grid
+    x y count-neighbors
     game-logic ;
 
 : simulate ( -- )
@@ -121,6 +106,12 @@ SYMBOL: new-grid
 
 : start ( -- )
     print-grid simulate nl 100000 sleep start ;
+
+1 0 1 assign-grid
+1 1 2 assign-grid
+1 2 0 assign-grid
+1 2 1 assign-grid
+1 2 2 assign-grid
 
 MAIN: start
 
