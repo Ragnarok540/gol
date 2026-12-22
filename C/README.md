@@ -27,7 +27,7 @@ int main(void) {
 - [C++](../C++/README.md)
 - [C#](../C%23/README.md)
 - Objective-C
-- D
+- [D](../D/README.md)
 - [Fortran](../Fortran/README.md)
 - [Nim](../Nim/README.md)
 - Zig

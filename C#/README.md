@@ -24,7 +24,7 @@ class HelloWorld {
 ## Related Languages
 
 - [C++](../C++/README.md)
-- D
+- [D](../D/README.md)
 - [Java](../Java/README.md)
 - Kotlin
 - Objective-C

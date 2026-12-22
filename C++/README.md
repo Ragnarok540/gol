@@ -24,7 +24,7 @@ int main() {
 
 - [C](../C/README.md)
 - [C#](../C%23/README.md)
-- D
+- [D](../D/README.md)
 - [Java](../Java/README.md)
 - Objective-C
 - [Simula](../Simula/README.md)

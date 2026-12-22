@@ -26,7 +26,7 @@ public class HelloWorld {
 - [C++](../C++/README.md)
 - [C#](../C%23/README.md)
 - Clojure
-- D
+- [D](../D/README.md)
 - Groovy
 - Kotlin
 - Objective-C

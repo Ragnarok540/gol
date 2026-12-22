@@ -29,7 +29,7 @@ cellular automaton known as [Conway's Game of Life](https://en.wikipedia.org/wik
 |C|C23|[Site](https://www.c-language.org/)|[README](/C/README.md)|
 |ChucK|1.5.5.9|[Site](https://chuck.cs.princeton.edu/)||
 |Crystal|1.22.2|[Site](https://crystal-lang.org/)||
-|D|1.42.0|[Site](https://dlang.org/)||
+|D|1.42.0|[Site](https://dlang.org/)|[README](/D/README.md)|
 |Dart|3.13.6|[Site](https://dart.dev/)||
 |Eiffel|2022|[Site](https://www.liberty-eiffel.org/)||
 |Elixir|1.20.1|[Site](https://elixir-lang.org/)|[README](/Elixir/README.md)|

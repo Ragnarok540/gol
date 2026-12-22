@@ -22,7 +22,7 @@ fn main() {
 
 - [C++](../C++/README.md)
 - [C](../C/README.md)
-- D
+- [D](../D/README.md)
 - Elm
 - [Erlang](../Erlang/README.md)
 - OCaml

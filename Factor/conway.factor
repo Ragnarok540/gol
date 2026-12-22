@@ -15,10 +15,6 @@ SYMBOL: i
 SYMBOL: j
     0 j set
 
-SYMBOL: state
-
-SYMBOL: neighbors
-
 SYMBOL: grid
     { } size get [ 0 prefix ] times grid set
 
