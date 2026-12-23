@@ -29,7 +29,7 @@ void main() {
 - Go
 - [Java](../Java/README.md)
 - [Python](../Python/README.md)
-- Swift
+- [Swift](../Swift/README.md)
 
 ## References
 

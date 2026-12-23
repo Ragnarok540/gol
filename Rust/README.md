@@ -26,7 +26,7 @@ fn main() {
 - Elm
 - [Erlang](../Erlang/README.md)
 - OCaml
-- Swift
+- [Swift](../Swift/README.md)
 - Zig
 
 ## References
