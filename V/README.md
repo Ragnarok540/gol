@@ -19,7 +19,7 @@ fn main() {
 ## Related Languages
 
 - Go
-- Kotlin
+- [Kotlin](../Kotlin/README.md)
 - Oberon
 - [Python](../Python/README.md)
 - [Rust](../Rust/README.md)

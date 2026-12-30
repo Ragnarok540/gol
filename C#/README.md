@@ -26,7 +26,7 @@ class HelloWorld {
 - [C++](../C++/README.md)
 - [D](../D/README.md)
 - [Java](../Java/README.md)
-- Kotlin
+- [Kotlin](../Kotlin/README.md)
 - Objective-C
 - [Simula](../Simula/README.md)
 - Smalltalk

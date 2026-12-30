@@ -28,7 +28,7 @@ public class HelloWorld {
 - Clojure
 - [D](../D/README.md)
 - Groovy
-- Kotlin
+- [Kotlin](../Kotlin/README.md)
 - Objective-C
 - Scala
 - [Simula](../Simula/README.md)
