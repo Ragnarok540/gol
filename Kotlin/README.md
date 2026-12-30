@@ -24,7 +24,6 @@ fun main() {
 - Groovy
 - [Java](../Java/README.md)
 - [JavaScript](../JavaScript/README.md)
-- [Python](../Python/README.md)
 - Scala
 - [V](../V/README.md)
 
