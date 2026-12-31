@@ -39,7 +39,7 @@ cellular automaton known as [Conway's Game of Life](https://en.wikipedia.org/wik
 |Fortran|2023|[Site](https://fortran-lang.org/)|[README](/Fortran/README.md)|
 |Freebasic|1.10.1|[Site](https://www.freebasic.net/)||
 |Go|1.26.2|[Site](https://go.dev/)||
-|Groovy|3.0.4|[Site](https://groovy-lang.org/)||
+|Groovy|3.0.4|[Site](https://groovy-lang.org/)|[README](/Groovy/README.md)|
 |Haxe|4.3.7|[Site](https://haxe.org/)||
 |Io|20151111|[Site](https://iolanguage.org/)||
 |Java|25.0.1|[Site](https://openjdk.org/)|[README](/Java/README.md)|

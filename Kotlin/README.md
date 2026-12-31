@@ -21,7 +21,7 @@ fun main() {
 
 - [C#](../C#/README.md)
 - Eiffel
-- Groovy
+- [Groovy](../Groovy/README.md)
 - [Java](../Java/README.md)
 - [JavaScript](../JavaScript/README.md)
 - Scala

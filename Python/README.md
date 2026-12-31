@@ -21,7 +21,7 @@ print("Hello, World!")
 ## Related Languages
 
 - [C++](../C++/README.md)
-- Groovy
+- [Groovy](../Groovy/README.md)
 - [JavaScript](../JavaScript/README.md)
 - [Nim](../Nim/README.md)
 - Perl

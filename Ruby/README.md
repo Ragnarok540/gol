@@ -20,7 +20,7 @@ puts "Hello World"
 - [Ada](../Ada/README.md)
 - Crystal
 - [Elixir](../Elixir/README.md)
-- Groovy
+- [Groovy](../Groovy/README.md)
 - Lua
 - [Python](../Python/README.md)
 
